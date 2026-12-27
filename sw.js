@@ -1,7 +1,7 @@
 /* GM – Terra dos Dinos — guarda o jogo no aparelho para funcionar sem internet.
    Mude o nome do cache a cada versão para os aparelhos baixarem os arquivos novos. */
-const CACHE = 'gm-dinos-v0.4.0';
-const ARQUIVOS = ['./', 'index.html', 'style.css', 'jogo.js', 'logo.webp', 'manifest.webmanifest',
+const CACHE = 'gm-dinos-v0.5.0';
+const ARQUIVOS = ['./', 'index.html', 'style.css', 'jogo.js', 'modelos3d.js', 'figuras3d.js', 'parque3d.js', 'lib/three.min.js', 'logo.webp', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {

@@ -43,10 +43,12 @@
     <div class="gmlogo"></div>
     <button id="bJogar" class="bolao pulsa">🚗</button>
     <div class="rotulo">JOGAR</div>
-    <div class="linha quatro">
+    <div class="linha seis">
+      <div class="item so3d"><button class="bola destaque" id="bPasseio">🌍</button><span>PASSEIO</span></div>
       <div class="item"><button class="bola" data-ir="mapa">🗺️</button><span>MUNDOS</span></div>
       <div class="item"><button class="bola" data-ir="garagem">🚙</button><span>CARROS</span></div>
       <div class="item"><button class="bola" data-ir="dinos">🦖</button><span>DINOS</span></div>
+      <div class="item so3d"><button class="bola" data-ir="boneco">🧒</button><span>BONECO</span></div>
       <div class="item"><button class="bola" data-ir="album">📒</button><span>ÁLBUM</span></div>
     </div>
   </div>
@@ -74,7 +76,18 @@
   <canvas id="previa" class="previa"></canvas>
   <div id="modelos" class="linha escolhas"></div>
   <div id="cores" class="linha quebra"></div>
-  <div id="roupas" class="linha"></div>
+</div>
+
+<!-- Boneco: vestir o Gabriel e o Matheus -->
+<div id="boneco" class="tela ceu rola so3d">
+  <button class="voltar" data-ir="menu">🏠</button>
+  <h1 class="titulo">Boneco</h1>
+  <canvas id="previaBoneco" class="previa alta"></canvas>
+  <div id="roupas" class="linha escolhas"></div>
+  <div id="penteados" class="linha escolhas"></div>
+  <div id="camisas" class="linha quebra"></div>
+  <div id="cabelos" class="linha quebra"></div>
+  <div id="peles" class="linha quebra"></div>
 </div>
 
 <!-- Dinos -->
@@ -107,10 +120,11 @@
     <label><input type="checkbox" id="oSom"> Sons</label>
     <label><input type="checkbox" id="oMusica"> Música</label>
     <label><input type="checkbox" id="oTudo"> Liberar todas as fases</label>
+    <label><input type="checkbox" id="oLeve"> Modo leve (se o celular ficar lento)</label>
     <button id="bTrocar" class="bt">Trocar de jogador</button>
     <button id="bZerar" class="bt perigo">Zerar o progresso deste jogador</button>
     <img class="marca" src="logo.webp" alt="EG Gamer X">
-    <p class="creditos">GM – Gabriel e Matheus na Terra dos Dinos · v0.4<br>Feito com carinho por <b>EG Gamer X</b><br>Sem anúncios · Sem internet</p>
+    <p class="creditos">GM – Gabriel e Matheus na Terra dos Dinos · v0.5<br>Feito com carinho por <b>EG Gamer X</b><br>Sem anúncios · Sem internet</p>
   </div>
 </div>
 
@@ -118,6 +132,7 @@
 <div id="jogo" class="tela">
   <canvas id="cv"></canvas>
   <button id="bSair" class="voltar">🏠</button>
+  <div id="carrega" hidden><span>🦖</span></div>
   <div id="fim" hidden>
     <div id="premio" class="pulsa"></div>
     <div id="estrelas"></div>
@@ -129,6 +144,10 @@
   </div>
 </div>
 
+<script src="lib/three.min.js"></script>
+<script src="modelos3d.js"></script>
+<script src="figuras3d.js"></script>
+<script src="parque3d.js"></script>
 <script src="jogo.js"></script>
 </body>
 </html>

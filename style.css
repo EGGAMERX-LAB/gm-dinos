@@ -143,3 +143,20 @@ button { font: inherit; border: 0; cursor: pointer; padding: 0; color: inherit; 
 .grade.quatro { grid-template-columns: repeat(4, 1fr); gap: 3cqw; }
 .grade.quatro .fase.fig { font-size: 11cqw; border-width: .9cqw; }
 .secao { grid-column: 1 / -1; font-size: 6cqw; font-weight: 900; color: #fff; text-shadow: 0 .5cqw 0 rgba(0,0,0,.35); margin-top: 3cqw; }
+
+/* v0.5: visual 3D, boneco e passeio */
+.linha.seis { display: grid; grid-template-columns: repeat(3, auto); gap: 2.6cqw 7cqw; }
+.linha.seis .bola { width: 17.5cqw; height: 17.5cqw; font-size: 9.5cqw; }
+.linha.seis .item { gap: 1cqw; }
+.linha.seis .item span { font-size: 3.6cqw; }
+.bola.destaque { background: radial-gradient(circle at 35% 28%, #9be7ff, #1e88ff 65%, #0d5fc4); }
+#menu .gmlogo { width: 36cqw; }
+#menu .bolao { width: 32cqw; height: 32cqw; font-size: 18cqw; }
+#menu .centro { gap: 2.6cqw; }
+#menu .rotulo { font-size: 6.5cqw; margin-top: -1cqw; }
+.rosto canvas, .avatar canvas { width: 100%; height: 100%; display: block; border-radius: 50%; }
+.previa.alta { height: 74cqw; }
+.cor.mini { width: 9.5cqw; height: 9.5cqw; border-width: 1cqw; }
+#carrega { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(#58b8ff, #c9ecff); font-size: 34cqw; }
+#carrega[hidden] { display: none; }
+#carrega span { animation: pula .4s ease-in-out infinite alternate; }
